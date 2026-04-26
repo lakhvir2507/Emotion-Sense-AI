@@ -42,7 +42,7 @@ A Machine Learning-based **Emotion Detection Web App** that predicts human emoti
 1. Clone the repository
 
 ```
-git clone https://github.com/your-username/EmotionSense-AI.git
+https://github.com/lakhvir2507/Emotion-Sense-AI
 cd EmotionSense-AI
 ```
 
